@@ -1,4 +1,4 @@
-Welcome to the juniper_srx_log_analyzer wiki!
+JUNIPER SRX LOG ANALYZER WIKI
 
 ![sample_output_1](https://github.com/moojit65/juniper_srx_log_analyzer/assets/40205617/bcf85e2f-22b3-4987-b470-6d50fc3f8428)
 
